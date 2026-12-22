@@ -48,6 +48,7 @@ ResonTeng 的個人作品集入口網站與 Google AdMob 根網域驗證倉庫�
 - 沒有 robots meta、沒有 robots.txt 時，Googlebot 預設允許爬取；robots.txt 回 404 不會擋收錄，但補上 Allow 全部＋sitemap 更明確。
 - 加速收錄：Google Search Console 新增「網址前置字元」資源 `https://lsteng.github.io/`，用 HTML 標籤驗證（`<meta name="google-site-verification">` 放在 index.html 的 `<head>`，驗證後不可移除），再提交 sitemap.xml 並用網址檢查「要求建立索引」。
 - 2026-12-22 已完成驗證、sitemap 提交與索引要求；收錄需要幾天，之後可用 `site:lsteng.github.io` 確認。
+- [Search Console 網址檢查紀錄](https://search.google.com/search-console/inspect?resource_id=https%3A%2F%2Flsteng.github.io%2F&id=MHs-ZsUezQ-ld8jqI4-E4g&alt_id=DVyOiJCI5QhHC60fpHpQgg)
 
 ### 其他
 
