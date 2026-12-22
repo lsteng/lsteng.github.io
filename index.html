@@ -66,6 +66,20 @@
       background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px;
     }
     .yt-box p { margin: 0 0 14px; color: var(--muted); font-size: 0.95rem; }
+
+    .hero { border-radius: 18px; overflow: hidden; border: 1px solid var(--border); margin-bottom: 22px; background: var(--card); }
+    .hero-banner { width: 100%; display: block; aspect-ratio: 1600/264; object-fit: cover; }
+    .hero-body { display: flex; gap: 16px; align-items: center; padding: 18px 20px 20px; flex-wrap: wrap; }
+    .hero-avatar { width: 72px; height: 72px; border-radius: 50%; flex: none; }
+    .hero-text { flex: 1; min-width: 220px; }
+    .hero-text h1 { font-size: 1.7rem; margin-bottom: 4px; }
+    .hero-text .subtitle { margin: 0; }
+    .card { padding: 0; overflow: hidden; }
+    .card-feature { width: 100%; display: block; aspect-ratio: 800/390; object-fit: cover; }
+    .card-body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 12px; flex: 1; }
+    .shots { display: flex; gap: 8px; }
+    .shots img { width: calc((100% - 16px)/3); border-radius: 10px; border: 1px solid var(--border); display: block; }
+    .yt-banner { width: 100%; display: block; border-radius: 12px; margin-bottom: 14px; }
     footer {
       margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--border);
       color: var(--muted); font-size: 0.86rem;
@@ -75,81 +89,111 @@
 </head>
 <body>
   <main>
-    <header>
-      <h1>ResonTeng</h1>
-      <p class="subtitle">睡前聽書與實用小工具，App 開源分享。</p>
-      <nav class="nav-links">
-        <a class="pill primary" href="https://play.google.com/store/apps/dev?id=5212763306198112376">Google Play 開發者主頁</a>
-        <a class="pill" href="https://www.youtube.com/@resonteng">YouTube @resonteng</a>
-        <a class="pill" href="https://github.com/lsteng">GitHub</a>
-      </nav>
+    <header class="hero">
+      <img class="hero-banner" src="assets/yt-banner.jpg" alt="ResonTeng YouTube 頻道橫幅">
+      <div class="hero-body">
+        <img class="hero-avatar" src="assets/yt-avatar.jpg" alt="ResonTeng 頭像">
+        <div class="hero-text">
+          <h1>ResonTeng</h1>
+          <p class="subtitle">睡前聽書與實用小工具，App 開源分享。</p>
+        </div>
+        <nav class="nav-links">
+          <a class="pill primary" href="https://play.google.com/store/apps/dev?id=5212763306198112376">Google Play 開發者主頁</a>
+          <a class="pill" href="https://www.youtube.com/@resonteng">YouTube @resonteng</a>
+          <a class="pill" href="https://github.com/lsteng">GitHub</a>
+        </nav>
+      </div>
     </header>
 
     <h2>Android Apps</h2>
     <p class="section-note">全部 MIT 開源，原始碼在 GitHub，安裝在 Google Play。</p>
     <section class="grid">
       <article class="card">
+        <img class="card-feature" src="assets/resonteng-feature.jpg" alt="" loading="lazy">
+        <div class="card-body">
         <div class="card-head">
           <img src="assets/resonteng.png" alt="R.T.聽書 icon">
           <div><h3>R.T.聽書</h3><span class="tag">聽書</span></div>
         </div>
         <p>搭配 ResonTeng YouTube 頻道的有聲聽書 App：書籍清單、章節跳轉、睡眠定時與續播進度。</p>
+
+        <div class="shots"><img src="assets/resonteng-shot1.jpg" alt="" loading="lazy"><img src="assets/resonteng-shot2.jpg" alt="" loading="lazy"><img src="assets/resonteng-shot3.jpg" alt="" loading="lazy"></div>
         <div class="actions">
           <a class="btn play" href="https://play.google.com/store/apps/details?id=com.aistudio.resonteng.kxmzqr">Google Play</a>
           <a class="btn" href="https://github.com/lsteng/resonteng-app">GitHub</a>
           <a class="btn" href="https://github.com/lsteng/resonteng-app/blob/main/PRIVACY.md">隱私權政策</a>
         </div>
+        </div>
       </article>
 
       <article class="card">
+        <img class="card-feature" src="assets/milk-feature.jpg" alt="" loading="lazy">
+        <div class="card-body">
         <div class="card-head">
           <img src="assets/milk.png" alt="鮮奶週報 icon">
           <div><h3>鮮奶週報</h3><span class="tag">生活</span></div>
         </div>
         <p>台北市「生生喝鮮奶」民間開源 App：查附近七大通路可兌換門市與商品（含官方圖片）、記錄本週換了沒、週末提醒不漏換。</p>
+
+        <div class="shots"><img src="assets/milk-shot1.jpg" alt="" loading="lazy"><img src="assets/milk-shot2.jpg" alt="" loading="lazy"><img src="assets/milk-shot3.jpg" alt="" loading="lazy"></div>
         <div class="actions">
           <a class="btn play" href="https://play.google.com/store/apps/details?id=com.milkweekly.app">Google Play</a>
           <a class="btn" href="https://github.com/lsteng/milk-weekly-app">GitHub</a>
           <a class="btn" href="https://github.com/lsteng/milk-weekly-app/blob/main/PRIVACY.md">隱私權政策</a>
         </div>
+        </div>
       </article>
 
       <article class="card">
+        <img class="card-feature" src="assets/deal-feature.jpg" alt="" loading="lazy">
+        <div class="card-body">
         <div class="card-head">
           <img src="assets/deal.png" alt="賣場優惠情報 icon">
           <div><h3>賣場優惠情報</h3><span class="tag">購物</span></div>
         </div>
         <p>大賣場限時優惠整理：商品照片、價牌照片與優惠價辨識，一眼看懂划不划算。</p>
+
+        <div class="shots"><img src="assets/deal-shot1.jpg" alt="" loading="lazy"><img src="assets/deal-shot2.jpg" alt="" loading="lazy"><img src="assets/deal-shot3.jpg" alt="" loading="lazy"></div>
         <div class="actions">
           <a class="btn play" href="https://play.google.com/store/apps/details?id=com.aistudio.dealscout.kvrpmw">Google Play</a>
           <a class="btn" href="https://github.com/lsteng/deal-scout-app">GitHub</a>
           <a class="btn" href="https://github.com/lsteng/deal-scout-app/blob/main/PRIVACY.md">隱私權政策</a>
         </div>
+        </div>
       </article>
 
       <article class="card">
+        <div class="card-body">
         <div class="card-head">
           <img src="assets/ticket.png" alt="機車!紅單 icon">
           <div><h3>機車!紅單</h3><span class="tag">工具</span></div>
         </div>
         <p>台灣交通違規罰則速查：機車、汽車與行人共 123 筆罰則、分類搜尋與記點規則，附監理服務網違規查詢連結。</p>
+
+        <div class="shots"><img src="assets/ticket-shot1.jpg" alt="" loading="lazy"><img src="assets/ticket-shot2.jpg" alt="" loading="lazy"><img src="assets/ticket-shot3.jpg" alt="" loading="lazy"></div>
         <div class="actions">
           <a class="btn play" href="https://play.google.com/store/apps/details?id=com.minwt.reson.ticket">Google Play</a>
           <a class="btn" href="https://github.com/lsteng/ticket-app">GitHub</a>
           <a class="btn" href="https://github.com/lsteng/ticket-app/blob/main/PRIVACY.md">隱私權政策</a>
         </div>
+        </div>
       </article>
 
       <article class="card">
+        <img class="card-feature" src="assets/invest-feature.jpg" alt="" loading="lazy">
+        <div class="card-body">
         <div class="card-head">
           <img src="assets/invest.png" alt="R.T.投資追蹤 icon">
           <div><h3>R.T.投資追蹤</h3><span class="tag">財經</span></div>
         </div>
         <p>台股／ETF 持股與月投入目標追蹤：CSV 與 Google Sheets 唯讀匯入、自備 Gemini Key 的 AI 評估摘要。</p>
+
+        <div class="shots"><img src="assets/invest-shot1.jpg" alt="" loading="lazy"><img src="assets/invest-shot2.jpg" alt="" loading="lazy"><img src="assets/invest-shot3.jpg" alt="" loading="lazy"></div>
         <div class="actions">
           <a class="btn play" href="https://play.google.com/store/apps/details?id=com.aistudio.resonteng.kmvxqp">Google Play</a>
           <a class="btn" href="https://github.com/lsteng/investment-tracker-app">GitHub</a>
           <a class="btn" href="https://github.com/lsteng/investment-tracker-app/blob/main/PRIVACY.md">隱私權政策</a>
+        </div>
         </div>
       </article>
     </section>
